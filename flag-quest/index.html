@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FlagQuest | Four Cubs Games</title>
+<meta name="description" content="Recognize flags, explore a map and collect passport stamps. Watch the FlagQuest trailer and try a quick geography quiz.">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://www.fourcubsgames.com/flag-quest/">
+<meta property="og:url" content="https://www.fourcubsgames.com/flag-quest/">
+<meta property="og:title" content="FlagQuest | Four Cubs Games">
+<meta property="og:description" content="Recognize flags, explore a map and collect passport stamps. Watch the FlagQuest trailer and try a quick geography quiz.">
+<meta property="og:site_name" content="Four Cubs Games">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.fourcubsgames.com/assets/flagquest-share.jpg">
+<link rel="icon" type="image/svg+xml" href="../assets/paw.svg">
+<link rel="preload" href="../assets/display.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../assets/pages.css">
+<script defer src="../contact.js"></script>
+<script defer src="../assets/pages.js"></script>
+<script defer src="../assets/quest.js"></script>
+</head>
+<body id="home" class="quest">
+<a class="skip" href="#content">Skip to content</a>
+<header><div class="top bound"><a class="brand" href="#home"><img src="../assets/fox.png" width="48" height="48" alt="">FlagQuest</a>
+<nav aria-label="Main" id="nav"><a href="../index.html">Home</a><a href="#quiz">Quiz</a><a href="#landmarks">Landmarks</a><a href="#parents">For parents</a><a class="mobile-policy" href="../privacy.html">Privacy Policy</a></nav>
+<div class="end"><a href="../support.html#flag-quest" class="support-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><path d="M3 15v-4a9 9 0 0 1 18 0v5q0 5-6 5h-3"/><rect x="3" y="11" width="4.3" height="6.8" rx="1.7"/><rect x="16.7" y="11" width="4.3" height="6.8" rx="1.7"/></svg>Support</a><button type="button" class="menu" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button></div></div></header>
+<main id="content">
+  <section class="expedition">
+    <div class="bound fq-intro">
+      <div>
+        <h1>FlagQuest</h1>
+        <p class="badge">Explore the World</p>
+        <p class="summary">Spot a flag, find its country on the map and collect a stamp in your passport. How far can you go?</p>
+        <div class="watch">
+          <a class="main-play" href="../assets/flagquest.mp4" id="watch"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4.7A2 2 0 0 1 8 3l13 7.3a2 2 0 0 1 0 3.4L8 21a2 2 0 0 1-3-1.7Z"/></svg>Watch trailer</a>
+          <p>Coming to iPhone</p>
+        </div>
+      </div>
+      <img class="fox" src="../assets/explorer.webp" width="1024" height="1536" alt="The explorer fox reaches out to a globe above the mountains.">
+    </div>
+    <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" opacity=".46" d="M0 10Q125 56 283 33T598 29T874 35T1198 18T1440 10V70H0Z"/><path fill="currentColor" d="M0 25C215 81 286 4 489 30S744 69 943 34 1192 74 1440 19V70H0Z"/></svg>
+  </section>
+  <section class="bound samplers" id="quiz">
+    <div class="test-intro">
+      <h2>Can you name the flag?</h2>
+      <p>Try five flags from around the world. Pick a country to reveal its capital.</p>
+      <p class="note">In the game, you can also build a flag from pieces, learn about wildlife and match countries to their shapes.</p>
+    </div>
+    <div class="sample" role="group" aria-label="Flag quiz">
+      <div class="tally"><span id="counter"></span><span id="score"></span></div>
+      <img id="flag" alt="" width="128" height="128" src="../assets/flags/HR.png">
+      <h3 id="prompt" tabindex="-1">Which country is this?</h3>
+      <div id="options"></div>
+      <p id="feedback" aria-live="polite"></p>
+      <button id="next" type="button" hidden>Next flag →</button>
+      <noscript>Turn on JavaScript to try the flag quiz.</noscript>
+    </div>
+  </section>
+  <section class="places" id="landmarks">
+    <div class="bound">
+      <h2>Landmark gallery</h2>
+      <p>Choose a picture to find out where it belongs.</p>
+      <div id="scenes" role="group" aria-label="Choose a landmark"></div>
+      <div class="reveal" aria-live="polite"><h3 id="landmark-name">Eiffel Tower</h3><span id="landmark-place">Paris, France</span></div>
+    </div>
+  </section>
+  <section class="bound samplers" id="parents">
+    <div class="test-intro">
+      <h2>For families</h2>
+      <p>Explore Europe for free. Parents can unlock all six continents and 195 countries with a one-time purchase in the Parent Area.</p>
+      <p>There are no ads or subscriptions. Play offline and choose a difficulty level to suit your explorer.</p>
+      <a class="clip" href="../support.html#flag-quest">FlagQuest support →</a>
+      <a class="clip" href="../privacy.html#flag-quest">Privacy Policy →</a>
+    </div>
+    <div class="outfit">
+      <div class="costume" role="img" aria-label="Safari Explorer"></div>
+      <div class="switcher"><button type="button" id="prev-look" aria-label="Previous outfit">←</button><strong aria-live="polite" id="look-name">Safari Explorer</strong><button type="button" id="next-look" aria-label="Next outfit">→</button></div>
+    </div>
+  </section>
+  <dialog id="trailer" aria-label="FlagQuest trailer"><button class="close" type="button" aria-label="Close trailer" autofocus>×</button>
+    <video src="../assets/flagquest.mp4" poster="../assets/explorer.webp" aria-label="FlagQuest trailer with music and game sounds. Learn the Croatian flag, find Italy and visit Paris." playsinline preload="none" controls></video>
+    <a class="fallback" hidden href="../assets/flagquest.mp4">Open trailer</a>
+  </dialog>
+</main>
+<footer><div class="bound">
+ <a href="../index.html"><img loading="lazy" src="../assets/studio.webp" alt="Four Cubs Games home" width="140" height="93"></a>
+ <nav aria-label="Games"><a href="../hop-lagoon/index.html">Hop Lagoon</a><a href="../flag-quest/index.html">FlagQuest</a></nav>
+ <nav aria-label="Footer"><a href="../about.html">About</a><a href="../support.html">Support</a><a href="../privacy.html">Privacy Policy</a></nav>
+</div></footer>
+</body></html>
