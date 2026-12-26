@@ -25,7 +25,11 @@ if(/^[^\s@?&#<>]+@[^\s@?&#<>]+\.[a-z]{2,}$/i.test(email)){
 }
 if(q('#issue')){
  const game=q('#game');
- const preselect=()=>{if(location.hash==='#flag-quest'||location.hash==='#hop-lagoon') game.selectedIndex=location.hash==='#flag-quest'?1:0};
+ const appNames = {'hop-lagoon':'Hop Lagoon','flag-quest':'FlagQuest',znam:'Znam!',packmate:'PackMate'};
+ const preselect=()=>{
+  const selected = appNames[location.hash.slice(1)] || appNames[new URLSearchParams(location.search).get('app')];
+  if(selected) game.value=selected;
+ };
  preselect();window.addEventListener('hashchange',()=>{preselect();refresh()});
  const detail=q('#detail'),topic=q('#topic'),result=q('#result'),status=q('#draft-status'),field=q('#draft');
  function refresh(){
@@ -59,7 +63,7 @@ looks.forEach(btn=>btn.onclick=()=>{
  const name=btn.getAttribute('aria-label'), price=Number(btn.dataset.price);
  looks.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
  doll.src=q('img',btn).src;doll.alt=name+' otter';
- q('#outfit').textContent=name;q('#cost').textContent=price?price+' coins':'Starter';
+ q('#outfit').textContent=name;q('#cost').textContent=price?price.toLocaleString('en-US')+' coins':'Starter';
  if(doll.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)doll.animate([{transform:'scale(.88) rotate(-4deg)'},{transform:'scale(1.03)'},{transform:'scale(1)'}],{duration:270});
 });
 const items=all('.piece'), spots=items.map(b=>b.style.cssText);

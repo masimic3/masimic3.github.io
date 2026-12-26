@@ -16,9 +16,9 @@ document.addEventListener('keydown', event => {
   }
 });
 function highlight() {
-  const games = location.hash === '#games';
+  const school = location.hash === '#school';
   menu.querySelectorAll('a').forEach(a => {
-    if (a.hash === (games ? '#games' : '#home')) a.setAttribute('aria-current', games ? 'location' : 'page');
+    if (a.hash === (school ? '#school' : '#home')) a.setAttribute('aria-current', school ? 'location' : 'page');
     else a.removeAttribute('aria-current');
   });
 }

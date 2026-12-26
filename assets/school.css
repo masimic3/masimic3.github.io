@@ -1,0 +1,79 @@
+/* The school apps share a ruled-paper background and their original app icons. */
+@font-face{font-family:SchoolRound;src:url(regular.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:SchoolRound;src:url(bold.woff) format("woff");font-weight:700 900;font-display:swap}
+.school-home,.school-page{--pen:#211e49;--muted:#514f6d;--paper:#fbf9f4;color:var(--pen);font-family:SchoolRound,system-ui,sans-serif}
+.school-wrap{width:min(90%,1170px);margin:0 auto}
+.school-home{scroll-margin-top:68px;background:var(--paper);padding:clamp(35px,5.5vw,86px) 0}
+.school-home h2{color:var(--pen);font:800 clamp(1.9rem,3.8vw,3.3rem)/1.07 SchoolRound,system-ui;margin:0 0 .65em;letter-spacing:-.045em}
+.school-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.4vw,36px)}
+.school-tile{color:#241746!important;text-decoration:none!important;display:grid;grid-template-columns:clamp(78px,10.5vw,145px) 1fr auto;align-items:center;gap:clamp(12px,2vw,26px);border:1px solid #d5c7e9;border-radius:22px;padding:clamp(14px,2.4vw,32px);background:#eee7fb;box-shadow:0 4px 0 #45306c17;transition:transform .18s}
+.tile-packmate{background:#ffefd6;border-color:#e9ceb2}
+.school-tile:hover{transform:translateY(-3px)}
+.school-tile img,.appmark{width:100%;height:auto;aspect-ratio:1;border-radius:23%}
+.school-tile>span{display:grid;gap:.45rem}
+.school-tile small,.school-kicker{font:700 .77rem/1.35 SchoolRound,system-ui;letter-spacing:.085em;text-transform:uppercase}
+.school-tile strong{font:800 clamp(1.6rem,2.6vw,2.55rem)/1 SchoolRound,system-ui;letter-spacing:-.045em}
+.school-tile span span{font:400 1rem/1.35 SchoolRound,system-ui}
+.school-tile i{font:700 1.6rem SchoolRound;align-self:start}
+.school-page{background:var(--paper);--accent:#553d91;--tint:#ece6f7;--light:#f6f1fc;min-height:100vh}
+.school-page.packmate{--accent:#8e471b;--tint:#ffdfaf;--light:#fff1dc}
+.school-page *{box-sizing:border-box}
+.school-page main{min-height:57vh}
+.school-page header .top{max-width:1220px}
+.school-page .shead{gap:20px}
+.shead img{max-width:96px;width:clamp(68px,8vw,95px);height:auto}
+.school-page header nav{position:static;display:flex;gap:clamp(16px,3vw,40px);margin:0 0 0 auto;padding:0;background:transparent;box-shadow:none}
+.school-page header a,.sfoot a{font:700 1rem/1.35 SchoolRound,system-ui;text-decoration:none}
+.school-page header a:hover,.sfoot a:hover{text-decoration:underline}
+.school-hero{position:relative;background:var(--tint);overflow:hidden}
+.school-hero>.school-wrap{position:relative;display:grid;grid-template-columns:1.13fr .87fr;align-items:center;gap:4%;padding:clamp(34px,6.8vw,96px) 0}
+.school-kicker{color:var(--accent);margin-bottom:1.2em}
+.school-page h1,.school-page h2,.school-page h3{font-family:SchoolRound,system-ui;color:var(--pen)}
+.school-hero h1{font-size:clamp(3.8rem,8vw,8rem);line-height:.98;letter-spacing:-.07em;margin:0 0 .18em}
+.school-hero .lead{max-width:38ch;color:var(--pen);font:700 clamp(1.12rem,2.3vw,1.8rem)/1.25 SchoolRound;margin:0}
+.school-hero .intro{color:var(--muted);max-width:49ch;margin:1.1em 0}
+.app-art{width:100%;min-height:260px;max-width:450px;justify-self:center;display:grid;place-items:center;isolation:isolate;position:relative;aspect-ratio:1.4;border-radius:38% 45% 36% 41%;background:repeating-linear-gradient(0deg,#ffffff85 0 23px,#4230781c 23px 24px);transform:rotate(-4deg)}
+.app-art:before,.app-art:after{content:"";position:absolute;z-index:-1;background:var(--accent);width:20%;height:8%;border-radius:100%;opacity:.18;transform:rotate(-33deg);left:3%;top:12%}
+.app-art:after{left:auto;top:auto;bottom:15%;right:3%}
+.app-art .appmark{width:54%;max-width:245px;transform:rotate(7deg);box-shadow:0 12px 0 #221d4e14,0 20px 34px #24133d2b}
+.school-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.school-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:100px;padding:.65rem 1.3rem;background:var(--accent);color:white!important;text-decoration:none!important;font:700 1rem SchoolRound,system-ui;border:0;cursor:pointer}
+.school-link{font:700 1rem SchoolRound;color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
+.school-body{padding:clamp(32px,5vw,72px) 0;display:grid;grid-template-columns:1.04fr .96fr;gap:clamp(26px,6vw,90px);align-items:start}
+.school-body h2,.school-doc h2{font-size:clamp(1.6rem,2.8vw,2.6rem);letter-spacing:-.045em;margin:0 0 .75em}
+.school-body h3,.school-doc h3{font-size:clamp(1.15rem,1.5vw,1.35rem);margin:0 0 .3em}
+.school-feature{padding:1.1rem 0;border-top:1px solid #d9d4db}
+.school-feature p,.school-doc p{margin:0;line-height:1.55;color:var(--muted)}
+.school-sample{background:#fff;border:1px solid #d9d4db;border-radius:22px;padding:clamp(22px,3.3vw,42px);box-shadow:0 6px 0 var(--tint);scroll-margin-top:100px}
+.school-sample .prompt{font-size:clamp(1.35rem,2.5vw,2rem);line-height:1.24;font-weight:700;color:var(--pen);margin:.65em 0}
+.school-sample details{border:0;padding:0}
+.school-sample details summary:after{content:none}
+.school-sample details summary{display:inline-flex}
+.school-sample details p{margin:1rem 0 0}
+.school-sample label{display:flex;align-items:center;gap:.65rem;min-height:48px;border-bottom:1px solid var(--tint);cursor:pointer}
+.school-sample input[type=checkbox]{width:1.25rem;height:1.25rem;accent-color:var(--accent)}
+.school-sample label:has(input:checked) span{text-decoration:line-through;color:var(--muted)}
+.school-sample fieldset{margin:1rem 0;padding:0;border:0}
+.school-sample legend{font-weight:bold}
+.school-sample output{color:var(--accent);font-weight:bold}
+.school-doc{max-width:760px;padding:clamp(35px,5vw,72px) 0}
+.school-doc h1{font-size:clamp(2.2rem,4.2vw,4rem);margin:.25em 0 .55em}
+.school-doc section{border-top:1px solid #d9d4db;padding:1.2rem 0}
+.school-doc h2{font-size:clamp(1.25rem,2vw,1.6rem);margin:0 0 .4em}
+.school-doc p+p{margin-top:.65em}
+.sfoot{background:#151238;color:#fff;padding:1.7rem 0}
+.sfoot .school-wrap{display:flex;gap:18px 32px;align-items:center;flex-wrap:wrap}
+.sfoot a{color:white}
+.sfoot strong{margin-right:auto}
+@media(max-width:720px){
+ .school-grid,.school-body,.school-hero>.school-wrap{grid-template-columns:1fr}
+ .school-tile{grid-template-columns:84px 1fr auto}.school-tile i{font-size:1.25rem}
+ .school-hero>.school-wrap{gap:25px;padding:28px 0 38px}
+ .app-art{grid-row:1;min-height:0;max-width:260px;aspect-ratio:2}
+ .app-art .appmark{width:44%}.school-kicker{margin:0 0 .65rem}
+ .school-body{gap:22px}.school-page header a{font-size:.92rem}
+ .school-page header .top{width:91%}.school-page header nav{gap:12px}
+ .sfoot .school-wrap{gap:12px 18px}.sfoot strong{width:100%}
+}
+@media(max-width:365px){.school-tile{grid-template-columns:64px 1fr auto;gap:10px}.school-tile span span{font-size:.9rem}.school-page header nav{gap:9px}.school-page header a{font-size:.84rem}}
+@media(prefers-reduced-motion:reduce){.school-tile:hover{transform:none}}

@@ -3,19 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>Four Cubs Games | Hop Lagoon &amp; FlagQuest</title>
-  <meta name="description" content="Meet the otter from Hop Lagoon and the fox from FlagQuest. Jump across the lagoon or learn flags, countries and capitals with Four Cubs Games.">
+  <title>Four Cubs Games | Games and school apps</title>
+  <meta name="description" content="Play Hop Lagoon and FlagQuest, practise school subjects in Croatian with Znam!, or pack for tomorrow with PackMate.">
   <meta name="theme-color" content="#18b4ff">
   <link rel="canonical" href="https://www.fourcubsgames.com/">
-  <meta property="og:title" content="Four Cubs Games | Choose your adventure">
+  <meta property="og:title" content="Four Cubs Games | Games and school apps">
   <meta property="og:type" content="website">
-  <meta property="og:description" content="Bounce through Hop Lagoon or explore the world with FlagQuest.">
+  <meta property="og:description" content="Explore Hop Lagoon, FlagQuest, Znam! and PackMate for iPhone.">
   <meta property="og:url" content="https://www.fourcubsgames.com/">
   <meta property="og:image" content="https://www.fourcubsgames.com/assets/studio.webp">
   <link rel="icon" href="assets/paw.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/four-cubs-games.png">
   <link href="assets/bold.woff" rel="preload" as="font" type="font/woff" crossorigin>
   <link rel="stylesheet" href="assets/home.css">
+  <link rel="stylesheet" href="assets/school.css">
   <script defer src="assets/home.js"></script>
 </head>
 <body id="home">
@@ -27,13 +28,13 @@
         <button id="open" aria-expanded="false" aria-label="Open menu" aria-controls="primary" type="button"><i></i><i></i><i></i></button>
         <nav id="primary" aria-label="Main">
           <a aria-current="page" href="#home">Home</a>
-          <a href="#games">Games</a>
+          <a href="#school">School apps</a>
           <a href="about.html">About</a>
           <a href="support.html">Support</a>
         </nav>
       </header>
-      <main id="games" tabindex="-1">
-        <h1>Choose your adventure</h1>
+      <main id="games" tabindex="-1" aria-labelledby="games-heading">
+        <h1 id="games-heading">Choose your adventure</h1>
         <div class="games">
           <a class="game" href="hop-lagoon/index.html" aria-label="Explore Hop Lagoon">
             <picture>
@@ -55,6 +56,15 @@
       </main>
     </div>
   </div>
+<section class="school-home" id="school" aria-labelledby="school-heading">
+ <div class="school-wrap"><h2 id="school-heading">For the school day</h2>
+ <div class="school-grid"><a class="school-tile tile-znam" href="znam/index.html">
+  <img src="assets/znam.png" width="1024" height="1024" alt="" loading="lazy">
+  <span><small>Study in Croatian</small><strong>Znam!</strong><span>Choose your lessons and practise for your next test.</span></span><i aria-hidden="true">↗</i>
+</a><a class="school-tile tile-packmate" href="packmate/index.html">
+  <img src="assets/packmate.png" width="1024" height="1024" alt="" loading="lazy">
+  <span><small>Family planner</small><strong>PackMate</strong><span>Turn tomorrow’s timetable into a schoolbag checklist.</span></span><i aria-hidden="true">↗</i>
+</a></div></div></section>
   <footer>
     <div class="bar">
       <small><img src="assets/paw.svg" alt="" width="31" height="28">© 2026 Four Cubs Games</small>
